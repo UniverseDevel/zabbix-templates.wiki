@@ -17,3 +17,5 @@ And created a dummy item to call this "check" (X sec update interval, 0 history/
 `mqtt.pub[{$MQTT_BROKER_HOST},shellies/{$MQTT_DEVICE_ID}/command,{$MQTT_BROKER_USER},{$MQTT_BROKER_PASS},announce]`
 
 With this, i can configure the update interval in zabbix, and no need a third party (=cron) to send the command.
+
+Suggestion made by Elbandi (https://github.com/UniverseDevel/zabbix-templates/issues/1#issue-1010060805)
